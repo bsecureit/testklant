@@ -10,13 +10,13 @@ export default function HomePage() {
       </Helmet>
       <div>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-blue-50 to-white py-20 sm:py-28">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="bg-secondary py-20 sm:py-28">
+        <div className="max-w-[1240px] mx-auto px-6">
           <div className="text-center">
-            <h1 className="text-5xl sm:text-6xl font-bold text-gray-900 mb-6">
+            <h1 className="text-5xl sm:text-6xl font-sans font-semibold text-white mb-6">
               Een website die voor je werkt
             </h1>
-            <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+            <p className="text-xl font-body text-muted mb-8 max-w-2xl mx-auto">
               Betaalbare websites voor ZZP'ers en MKB — snel geleverd, persoonlijk contact, geen gedoe.
             </p>
           </div>
@@ -25,9 +25,9 @@ export default function HomePage() {
 
       {/* Main Message */}
       <section className="py-16 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1240px] mx-auto px-6">
           <div className="max-w-3xl mx-auto">
-            <p className="text-lg text-gray-700 mb-8 leading-relaxed">
+            <p className="text-lg font-body text-dark mb-8 leading-relaxed">
               Je hebt geen duur bureau nodig om online indruk te maken. Je hebt een website die helder is, snel laadt en bezoekers omzet in klanten. Dat is wat wij bouwen.
             </p>
           </div>
@@ -35,24 +35,24 @@ export default function HomePage() {
       </section>
 
       {/* USPs */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-16 bg-white">
+        <div className="max-w-[1240px] mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div>
-              <h3 className="text-lg font-bold text-gray-900 mb-3">Helder design</h3>
-              <p className="text-gray-600">
+            <div className="bg-secondary text-white p-8 rounded-none border-l-4 border-primary">
+              <h3 className="text-lg font-sans font-semibold text-primary mb-3">Helder design</h3>
+              <p className="font-body text-muted">
                 Duidelijke boodschap. Geen afleiding, geen toeters. Gewoon een website die werkt.
               </p>
             </div>
-            <div>
-              <h3 className="text-lg font-bold text-gray-900 mb-3">Snel geleverd</h3>
-              <p className="text-gray-600">
+            <div className="bg-secondary text-white p-8 rounded-none border-l-4 border-primary">
+              <h3 className="text-lg font-sans font-semibold text-primary mb-3">Snel geleverd</h3>
+              <p className="font-body text-muted">
                 Binnen weken online. We werken rechtstreeks met jou samen — geen accountmanagers, geen vage offertes.
               </p>
             </div>
-            <div>
-              <h3 className="text-lg font-bold text-gray-900 mb-3">Persoonlijk contact</h3>
-              <p className="text-gray-600">
+            <div className="bg-secondary text-white p-8 rounded-none border-l-4 border-primary">
+              <h3 className="text-lg font-sans font-semibold text-primary mb-3">Persoonlijk contact</h3>
+              <p className="font-body text-muted">
                 Je spreekt rechtstreeks met het team. Geen verrassingen achteraf, geen verstopte kosten.
               </p>
             </div>
@@ -62,10 +62,10 @@ export default function HomePage() {
 
       {/* Approach */}
       <section className="py-16 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1240px] mx-auto px-6">
           <div className="max-w-3xl">
-            <h2 className="text-3xl font-bold text-gray-900 mb-6">Hoe we werken</h2>
-            <p className="text-lg text-gray-700 leading-relaxed mb-8">
+            <h2 className="text-3xl font-sans font-semibold text-dark mb-6">Hoe we werken</h2>
+            <p className="text-lg font-body text-dark leading-relaxed mb-8">
               We starten met een gesprek. Jij vertelt wat je nodig hebt, wij vertalen dat naar een site die doet wat hij moet doen. Van concept tot go-live begeleiden we je stap voor stap.
             </p>
           </div>
@@ -73,24 +73,24 @@ export default function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-blue-50">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">
+      <section className="py-16 bg-secondary">
+        <div className="max-w-[1240px] mx-auto px-6 text-center">
+          <h2 className="text-3xl font-sans font-semibold text-white mb-6">
             Klaar om te beginnen?
           </h2>
-          <p className="text-lg text-gray-700 mb-8 max-w-2xl mx-auto">
+          <p className="text-lg font-body text-muted mb-8 max-w-2xl mx-auto">
             Vraag vandaag een offerte aan. We reageren binnen één werkdag.
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Link
               to="/contact"
-              className="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition font-medium text-lg"
+              className="bg-white text-primary font-sans text-sm px-8 py-4 rounded-none hover:bg-[#6d6d6d] hover:text-white transition-colors font-semibold"
             >
               Vraag een offerte aan
             </Link>
             <Link
               to="/diensten"
-              className="bg-white text-blue-600 border-2 border-blue-600 px-8 py-3 rounded-lg hover:bg-blue-50 transition font-medium text-lg"
+              className="bg-primary text-dark font-sans text-sm px-8 py-4 rounded-none hover:bg-teal transition-colors font-semibold"
             >
               Bekijk onze diensten
             </Link>

@@ -34,13 +34,13 @@ export default function CaseStudysPage() {
       </Helmet>
       <div>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-blue-50 to-white py-20">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="bg-secondary py-20">
+        <div className="max-w-[1240px] mx-auto px-6">
           <div className="text-center">
-            <h1 className="text-5xl font-bold text-gray-900 mb-6">
+            <h1 className="text-5xl font-sans font-semibold text-white mb-6">
               Hoe we het aanpakken
             </h1>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            <p className="text-xl font-body text-muted max-w-2xl mx-auto">
               Drie projecten, drie branches, één aanpak. Zo werken we voor ondernemers zoals jij.
             </p>
           </div>
@@ -49,9 +49,9 @@ export default function CaseStudysPage() {
 
       {/* Intro */}
       <section className="py-12 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1240px] mx-auto px-6">
           <div className="max-w-3xl">
-            <p className="text-lg text-gray-700 leading-relaxed">
+            <p className="text-lg font-body text-dark leading-relaxed">
               Elke ondernemer heeft een ander verhaal. Maar de uitdaging is vaak dezelfde: online goed voor de dag komen zonder er weken van je leven in te steken. Hieronder drie projecten die laten zien hoe wij dat aanpakken.
             </p>
           </div>
@@ -59,39 +59,39 @@ export default function CaseStudysPage() {
       </section>
 
       {/* Case Studies */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-16 bg-white">
+        <div className="max-w-[1240px] mx-auto px-6">
           <div className="space-y-12">
             {cases.map((caseStudy) => (
-              <div key={caseStudy.id} className="bg-white rounded-lg p-8 border border-gray-200">
-                <h3 className="text-2xl font-bold text-gray-900 mb-6">
+              <div key={caseStudy.id} className="bg-secondary text-white rounded-none p-8 border-l-4 border-primary">
+                <h3 className="text-2xl font-sans font-semibold text-primary mb-6">
                   {caseStudy.label}
                 </h3>
                 
                 <div className="space-y-6">
                   <div>
-                    <h4 className="text-sm font-bold text-gray-500 uppercase tracking-wide mb-2">
+                    <h4 className="text-sm font-sans font-bold text-teal uppercase tracking-wide mb-2">
                       Uitdaging
                     </h4>
-                    <p className="text-gray-700 leading-relaxed">
+                    <p className="font-body text-muted leading-relaxed">
                       {caseStudy.uitdaging}
                     </p>
                   </div>
                   
                   <div>
-                    <h4 className="text-sm font-bold text-gray-500 uppercase tracking-wide mb-2">
+                    <h4 className="text-sm font-sans font-bold text-teal uppercase tracking-wide mb-2">
                       Aanpak
                     </h4>
-                    <p className="text-gray-700 leading-relaxed">
+                    <p className="font-body text-muted leading-relaxed">
                       {caseStudy.aanpak}
                     </p>
                   </div>
                   
                   <div>
-                    <h4 className="text-sm font-bold text-gray-500 uppercase tracking-wide mb-2">
+                    <h4 className="text-sm font-sans font-bold text-teal uppercase tracking-wide mb-2">
                       Resultaat
                     </h4>
-                    <p className="text-gray-700 leading-relaxed font-medium text-blue-600">
+                    <p className="font-body text-primary leading-relaxed font-semibold">
                       {caseStudy.resultaat}
                     </p>
                   </div>
@@ -103,24 +103,24 @@ export default function CaseStudysPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">
+      <section className="py-16 bg-secondary">
+        <div className="max-w-[1240px] mx-auto px-6 text-center">
+          <h2 className="text-3xl font-sans font-semibold text-white mb-6">
             Herken jij je in een van deze situaties?
           </h2>
-          <p className="text-lg text-gray-700 mb-8">
+          <p className="text-lg font-body text-muted mb-8">
             Dan weten we genoeg. Laat ons weten wat jij nodig hebt.
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Link
               to="/contact"
-              className="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition font-medium text-lg"
+              className="bg-white text-primary font-sans text-sm px-8 py-4 rounded-none hover:bg-[#6d6d6d] hover:text-white transition-colors font-semibold"
             >
               Vraag een offerte aan
             </Link>
             <Link
               to="/contact"
-              className="bg-white text-blue-600 border-2 border-blue-600 px-8 py-3 rounded-lg hover:bg-blue-50 transition font-medium text-lg"
+              className="bg-primary text-dark font-sans text-sm px-8 py-4 rounded-none hover:bg-teal transition-colors font-semibold"
             >
               Neem contact op
             </Link>
