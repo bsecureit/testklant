@@ -1,8 +1,14 @@
 import { Link } from 'react-router-dom'
+import { Helmet } from 'react-helmet-async'
 
 export default function OverOnsPage() {
   return (
-    <div>
+    <>
+      <Helmet>
+        <title>Over Ons — Testklant | Webdesign ZZP & MKB</title>
+        <meta name="description" content="Klein team, grote betrokkenheid. Wij bouwen websites voor ZZP'ers en MKB met een hands-on aanpak, korte lijnen en eerlijke prijzen." />
+      </Helmet>
+      <div>
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-blue-50 to-white py-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -75,6 +81,7 @@ export default function OverOnsPage() {
           </div>
         </div>
       </section>
-    </div>
+      </div>
+    </>
   )
 }

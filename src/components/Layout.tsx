@@ -1,6 +1,8 @@
+import { useState } from 'react'
 import { Outlet, Link } from 'react-router-dom'
 
 export default function Layout() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   return (
     <div className="flex flex-col min-h-screen bg-white">
       {/* Header */}
@@ -9,7 +11,9 @@ export default function Layout() {
           <Link to="/" className="text-2xl font-bold text-gray-900">
             Testklant
           </Link>
-          <ul className="flex gap-6 items-center">
+          
+          {/* Desktop Menu */}
+          <ul className="hidden md:flex gap-6 items-center">
             <li>
               <Link to="/" className="text-gray-700 hover:text-gray-900 font-medium transition">
                 Home
@@ -39,7 +43,71 @@ export default function Layout() {
               </Link>
             </li>
           </ul>
+
+          {/* Mobile Menu Button */}
+          <button
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            className="md:hidden flex flex-col gap-1.5 p-2"
+            aria-label="Toggle menu"
+          >
+            <span className={`h-0.5 w-6 bg-gray-900 transition-transform ${mobileMenuOpen ? 'rotate-45 translate-y-2' : ''}`}></span>
+            <span className={`h-0.5 w-6 bg-gray-900 transition-opacity ${mobileMenuOpen ? 'opacity-0' : ''}`}></span>
+            <span className={`h-0.5 w-6 bg-gray-900 transition-transform ${mobileMenuOpen ? '-rotate-45 -translate-y-2' : ''}`}></span>
+          </button>
         </nav>
+
+        {/* Mobile Menu */}
+        {mobileMenuOpen && (
+          <nav className="md:hidden bg-gray-50 border-t border-gray-200">
+            <ul className="flex flex-col gap-0">
+              <li>
+                <Link
+                  to="/"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block px-4 sm:px-6 lg:px-8 py-3 text-gray-700 hover:bg-gray-100 border-b border-gray-200 transition"
+                >
+                  Home
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/over-ons"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block px-4 sm:px-6 lg:px-8 py-3 text-gray-700 hover:bg-gray-100 border-b border-gray-200 transition"
+                >
+                  Over ons
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/diensten"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block px-4 sm:px-6 lg:px-8 py-3 text-gray-700 hover:bg-gray-100 border-b border-gray-200 transition"
+                >
+                  Diensten
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/casestudys"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block px-4 sm:px-6 lg:px-8 py-3 text-gray-700 hover:bg-gray-100 border-b border-gray-200 transition"
+                >
+                  Projecten
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/contact"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block px-4 sm:px-6 lg:px-8 py-3 bg-blue-600 text-white hover:bg-blue-700 transition font-medium"
+                >
+                  Contact
+                </Link>
+              </li>
+            </ul>
+          </nav>
+        )}
       </header>
 
       {/* Main Content */}

@@ -1,8 +1,14 @@
 import { Link } from 'react-router-dom'
+import { Helmet } from 'react-helmet-async'
 
 export default function HomePage() {
   return (
-    <div>
+    <>
+      <Helmet>
+        <title>Websites voor ZZP & MKB | Testklant</title>
+        <meta name="description" content="Betaalbare, professionele websites voor ZZP'ers en MKB. Snel geleverd, persoonlijk contact en design dat converteert. Vraag vandaag een offerte aan." />
+      </Helmet>
+      <div>
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-blue-50 to-white py-20 sm:py-28">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -91,6 +97,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-    </div>
+      </div>
+    </>
   )
 }
