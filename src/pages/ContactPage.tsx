@@ -5,13 +5,19 @@ export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false)
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    // Let Netlify handle the form submission natively
-    // Just show success message
-    setSubmitted(true)
-    setTimeout(() => {
-      setSubmitted(false)
-      e.currentTarget.reset()
-    }, 3000)
+    e.preventDefault()
+    const formData = new FormData(e.currentTarget)
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(formData as any).toString()
+    })
+      .then(() => {
+        setSubmitted(true)
+        e.currentTarget.reset()
+        setTimeout(() => setSubmitted(false), 3000)
+      })
+      .catch(err => console.error('Form submission error:', err))
   }
 
   return (
